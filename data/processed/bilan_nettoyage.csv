@@ -1,0 +1,12 @@
+,valeur
+lignes_brutes,187
+doublons_exacts,0
+apres_dedup,184
+rejetees_prix_surface,8
+rejetees_prix_m2_irrealiste,16
+manquants_avant,11
+outliers_iqr,29
+outliers_iforest,8
+lignes_finales,160
+manquants_apres,0
+doublons_apres,0

@@ -1,0 +1,258 @@
+{
+ "dimensions": [
+  160,
+  28
+ ],
+ "describe": {
+  "prix_mad": {
+   "count": 160.0,
+   "mean": 13477.4,
+   "std": 12628.0,
+   "min": 230.0,
+   "25%": 6000.0,
+   "50%": 8500.0,
+   "75%": 15000.0,
+   "max": 80000.0
+  },
+  "surface_m2": {
+   "count": 160.0,
+   "mean": 168.5,
+   "std": 235.1,
+   "min": 16.0,
+   "25%": 76.0,
+   "50%": 96.5,
+   "75%": 150.0,
+   "max": 2000.0
+  },
+  "prix_m2": {
+   "count": 160.0,
+   "mean": 96.0,
+   "std": 44.9,
+   "min": 13.7,
+   "25%": 64.3,
+   "50%": 89.9,
+   "75%": 120.0,
+   "max": 333.3
+  },
+  "pieces": {
+   "count": 160.0,
+   "mean": 3.6,
+   "std": 1.7,
+   "min": 1.0,
+   "25%": 2.0,
+   "50%": 3.0,
+   "75%": 5.0,
+   "max": 9.0
+  },
+  "chambres": {
+   "count": 160.0,
+   "mean": 2.4,
+   "std": 1.1,
+   "min": 1.0,
+   "25%": 2.0,
+   "50%": 2.0,
+   "75%": 3.0,
+   "max": 6.0
+  },
+  "salles_bain": {
+   "count": 160.0,
+   "mean": 1.9,
+   "std": 1.1,
+   "min": 1.0,
+   "25%": 1.0,
+   "50%": 2.0,
+   "75%": 2.0,
+   "max": 7.0
+  }
+ },
+ "skew": {
+  "prix_mad": 2.33,
+  "surface_m2": 4.55,
+  "prix_m2": 1.37,
+  "pieces": 0.84,
+  "chambres": 0.86,
+  "salles_bain": 1.64
+ },
+ "n_par_ville": {
+  "Marrakech": 26,
+  "Casablanca": 24,
+  "Temara": 23,
+  "Rabat": 20,
+  "Tanger": 20,
+  "Agadir": 19,
+  "Meknes": 14,
+  "Mohammedia": 14
+ },
+ "n_par_type": {
+  "Appartement": 138,
+  "Villa": 21,
+  "Autre": 1
+ },
+ "pente_loglog": 0.83,
+ "corr_prix_surface": 0.82,
+ "classement_villes": {
+  "Meknes": 55.4,
+  "Mohammedia": 73.2,
+  "Temara": 75.0,
+  "Tanger": 82.3,
+  "Agadir": 89.3,
+  "Marrakech": 97.1,
+  "Rabat": 109.4,
+  "Casablanca": 126.4
+ },
+ "manquants": {
+  "pieces": 8,
+  "chambres": 0,
+  "salles_bain": 1
+ },
+ "traitement_manquants": {
+  "Suppression": {
+   "n": 152,
+   "moyenne": 3.61,
+   "ecart_type": 1.72
+  },
+  "Médiane": {
+   "n": 160,
+   "moyenne": 3.58,
+   "ecart_type": 1.68
+  },
+  "kNN (k=5)": {
+   "n": 160,
+   "moyenne": 3.62,
+   "ecart_type": 1.72
+  }
+ },
+ "outliers": {
+  "iqr": 29,
+  "iforest": 8,
+  "les_deux": 6
+ },
+ "asymetrie_avant_apres": {
+  "prix_mad": [
+   2.33,
+   -0.08
+  ],
+  "surface_m2": [
+   4.55,
+   1.23
+  ]
+ },
+ "constantes": [],
+ "redondantes": [
+  [
+   "log_surface",
+   "chambres",
+   0.87
+  ]
+ ],
+ "selection": {
+  "lasso_abs": {
+   "log_surface": 0.495,
+   "ville_freq": 0.108,
+   "salles_bain": 0.104,
+   "nb_equipements": 0.0,
+   "pieces": 0.0,
+   "meuble": 0.026,
+   "climatisation": 0.076,
+   "chambres": 0.0,
+   "terrasse_balcon": 0.0,
+   "ascenseur": 0.014,
+   "parking": 0.0,
+   "piscine": 0.0,
+   "est_villa": 0.0
+  },
+  "rf": {
+   "log_surface": 0.775,
+   "ville_freq": 0.063,
+   "salles_bain": 0.034,
+   "nb_equipements": 0.032,
+   "pieces": 0.027,
+   "meuble": 0.015,
+   "climatisation": 0.014,
+   "chambres": 0.012,
+   "terrasse_balcon": 0.008,
+   "ascenseur": 0.006,
+   "parking": 0.005,
+   "piscine": 0.004,
+   "est_villa": 0.004
+  }
+ },
+ "selectionnees": [
+  "log_surface",
+  "salles_bain",
+  "nb_equipements",
+  "ville_freq",
+  "meuble",
+  "ascenseur",
+  "climatisation"
+ ],
+ "r2_lasso": 0.71,
+ "acp_variance": [
+  0.564,
+  0.21,
+  0.122,
+  0.055,
+  0.032,
+  0.017,
+  0.0
+ ],
+ "acp_cum": [
+  0.564,
+  0.774,
+  0.896,
+  0.951,
+  0.983,
+  1.0,
+  1.0
+ ],
+ "acp_valeurs_propres": [
+  3.97,
+  1.48,
+  0.86,
+  0.38,
+  0.23,
+  0.12,
+  0.0
+ ],
+ "acp_correlations_vars": {
+  "log_prix": [
+   0.82,
+   0.49,
+   -0.25
+  ],
+  "log_surface": [
+   0.96,
+   -0.07,
+   -0.01
+  ],
+  "log_prix_m2": [
+   -0.17,
+   0.89,
+   -0.38
+  ],
+  "pieces": [
+   0.82,
+   -0.07,
+   0.24
+  ],
+  "chambres": [
+   0.94,
+   -0.18,
+   0.02
+  ],
+  "salles_bain": [
+   0.9,
+   0.03,
+   -0.1
+  ],
+  "nb_equipements": [
+   0.03,
+   0.63,
+   0.77
+  ]
+ },
+ "cos2_median_plan12": 0.76,
+ "acp_nb_axes_kaiser": 2,
+ "n_variables_final": 39,
+ "n_numeriques_final": 28
+}
